@@ -69,7 +69,7 @@ setInterval(async function() {
 }, 10000)
 
 async function getItem(field) {
-  const docRefText = doc(db, "notes", field);
-  const docSnapText = await getDoc(docRefText);
-  return docSnapText;
+    const docRefText = doc(db, "notes", field);
+    const docSnapText = await getDoc(docRefText);
+    return docSnapText;
 }

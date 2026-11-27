@@ -53,15 +53,15 @@ input[type="file"] {
 
 	background: linear-gradient( #0e0e0e 65%, #030303 66%) top .03em center / 100% .30em repeat-y;
 	box-shadow: 
-0px -1px 0px 2px #aaa, 
-0 -7px 5px -5px #000, 
-0 -15px 30px -15px #000, 
-0 3px 4px -2px #000, 
--60px 30px 70px -70px #000, 
-70px 30px 70px -70px #000, 
-0px 200px 20px rgba(#fff, .05),
-inset 0 0 25px #000, 
-inset 0 0 5px #000;
+        0px -1px 0px 2px #aaa, 
+        0 -7px 5px -5px #000, 
+        0 -15px 30px -15px #000, 
+        0 3px 4px -2px #000, 
+        -60px 30px 70px -70px #000, 
+        70px 30px 70px -70px #000, 
+        0px 200px 20px rgba(#fff, .05),
+        inset 0 0 25px #000, 
+        inset 0 0 5px #000;
 	
 	&:focus {
 		outline: none;
@@ -78,17 +78,15 @@ body {
 
 
 #coffee {
-    width: 300px;
-    height: 300px;
+    width: 32px;
+    height: 32px;
     background-image: url("CoffeeMakerPixelArt1.png");
     background-position: 0 0;
-    background-size: 300px 300px;
+    background-size: 32px 32px;
     animation-name: move;
     animation-duration: 5s;
     animation-timing-function: step-start;
     animation-iteration-count:infinite;
-    margin-left: auto;
-    margin-right: auto;
 }
 
 @keyframes move {
